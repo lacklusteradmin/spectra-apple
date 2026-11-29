@@ -1,5 +1,17 @@
 # Changelog
 
+## Beta Commit 276
+
+- **The history note reads "History before <date> isn't kept by the
+  network's nodes."** (`HistoryView`, `resources/strings/` synced from
+  spectra; before: "Some history before …"; core now marks a wallet's history
+  cut whenever the node it reads keeps less than the whole chain, whether or
+  not the wallet had older transactions)
+- Total: 1 .swift file changed, +1 −1 lines; resource files:
+  `resources/strings/` (3 tables); dependencies unchanged; `make lint` and
+  `check-ui` passing; tests passing in `make test-ios` 111 → 111;
+  `make test-mac` 106 → 106.
+
 ## Beta Commit 275
 
 - **String tables synced from spectra** (`resources/strings/`: "Endpoint is
