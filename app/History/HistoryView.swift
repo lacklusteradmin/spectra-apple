@@ -202,7 +202,7 @@ struct HistoryListView: View {
                     .opacity(isLoadingPage && loadedFilterKey != filterKey ? 0.5 : 1)
                     if shouldShowPagingControls { historyPagingControls }
                     if let keptSince = store.historyPaging.historyKeptSince(for: historyWalletIds) {
-                        Label(AppLocalization.format("Some history before %@ isn't kept by the network's nodes.",
+                        Label(AppLocalization.format("History before %@ isn't kept by the network's nodes.",
                                                      keptSince.appFormatted(time: .omitted)),
                               systemImage: "clock.badge.exclamationmark")
                             .font(.footnote).foregroundStyle(.secondary)
