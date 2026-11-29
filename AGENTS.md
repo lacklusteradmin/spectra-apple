@@ -143,6 +143,11 @@ pre-existing without evidence.
   checkout and rebuild and copy the package. A Swift file that uses core says `import SpectraCore`.
 - [docs/IOS-UI.md](docs/IOS-UI.md) is the authority for Liquid Glass,
   typography, color, layout and corner radii.
+- Push a page rather than present a sheet for what a page opens to change
+  options or read more: I do not like popups. A sheet stays for what has to
+  float over the page, such as the camera scanner. (2026-11-28: the seed
+  import's Advanced Options was a sheet; I asked for a page pushed from a
+  button at the top right of the seed phrase page.)
 - The app targets **iOS 26** and **macOS 26** (the deployment targets in the
   Xcode project) from one target and one set of sources, in the **Swift 6**
   language mode. A view names a platform through the helpers in
