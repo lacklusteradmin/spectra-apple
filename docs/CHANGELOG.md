@@ -1,5 +1,22 @@
 # Changelog
 
+## Beta Commit 271
+
+- **The send composer's Contacts menu offers the user's other wallets on the
+  network** (`AddressEntryRow.ownWallets`, `SendRecipientPage`; core's
+  `ownWalletRecipients`)
+  - They are listed in a "Your wallets" section over the contacts, each at the
+    address core gives it, and picking one fills the recipient field.
+  - Contacts is dimmed only when the network has neither a saved contact nor
+    another wallet (before: no saved contact).
+- **SPX6900 draws the letter mark** (`app/Assets.xcassets/crypto/`:
+  `spx6900.imageset` removed; spectra's catalog names no artwork for it)
+- Docs: `IOS-UI.md` (Addresses).
+- Total: 2 .swift files changed, +46 −13 lines; resource files:
+  `resources/strings/` (3 tables), `app/Assets.xcassets/crypto/spx6900.imageset`
+  (removed); dependencies unchanged; `make lint` and `check-ui` passing; tests
+  passing in `make test-ios` 110 → 110; `make test-mac` 105 passing.
+
 ## Beta Commit 270
 
 - **The send composer's Next turns on as soon as core accepts the recipient**
