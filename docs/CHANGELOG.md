@@ -1,5 +1,22 @@
 # Changelog
 
+## Beta Commit 282
+
+- **Icons synced from spectra** (`app/Assets.xcassets/`)
+  - `crypto/`: `bat`, `just`, `usat`, `vechain`, `leo` and `sui` are
+    re-placed on their disc, and `chain/vechain` and `chain/sui` on their
+    tile.
+  - `chain/ecash` draws eCash's mark without the coin's disc over it.
+  - `crypto/` has 49 new imagesets, the marks of 49 of the 64 tokens
+    spectra's catalog adds.
+- **SHIB, SNEK, PEPE and FLOKI draw the letter mark**
+  (`app/Assets.xcassets/crypto/`: `shibainu`, `snek`, `pepe` and `floki`
+  imagesets removed; spectra's catalog names no artwork for them)
+- Total: 0 .swift files changed; resource files:
+  `app/Assets.xcassets/crypto/` (49 imagesets new, 6 changed, 4 removed)
+  and `chain/` (3 changed); `make lint` and `make check-ui` passing;
+  `make test-ios` not run.
+
 ## Beta Commit 280
 
 - **A send's progress never goes back** (`SendSession.refresh`; before: a
