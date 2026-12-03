@@ -1,5 +1,26 @@
 # Changelog
 
+## Beta Commit 286
+
+- **The docs link spectra and spectra-android and read like theirs**
+  (`README.md`, `docs/ARCHITECTURE.md`, `docs/OPEN-ITEMS.md`,
+  `docs/SWIFT-BINDINGS.md`, `docs/IOS-UI.md`, `scripts/README.md`)
+  - `README.md` introduces the app in one paragraph and links spectra's
+    product direction (before: a copy of spectra's Product direction), and
+    links spectra-android, this repository's `docs/ARCHITECTURE.md` and its
+    CHANGELOG.
+  - spectra's `AGENTS.md`, `docs/ARCHITECTURE.md`, `docs/OPEN-ITEMS.md`,
+    `docs/FFI-BOUNDARY.md` and `scripts/` are links to them on GitHub (before:
+    names without links).
+  - `ARCHITECTURE.md` spells dApp as spectra's docs do.
+  - `IOS-UI.md` spells "colour", "behaviour" and "centre", as the rest of the
+    docs do.
+- Docs: `README.md` (intro, Development); `docs/ARCHITECTURE.md` (intro,
+  dApps); `docs/OPEN-ITEMS.md` (intro); `docs/SWIFT-BINDINGS.md` (intro);
+  `docs/IOS-UI.md` (intro, Product decision, Design baseline, macOS);
+  `scripts/README.md` (intro).
+- Total: No code changed.
+
 ## Beta Commit 285
 
 - **A Cardano wallet's setup summary no longer says that ADA beside native

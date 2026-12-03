@@ -1,8 +1,11 @@
 # Open items
 
 App work that remains. Delete an item once it is done. Core's remaining work is
-in spectra's `docs/OPEN-ITEMS.md`, and Rule 0 and Funds and keys in spectra's
-`AGENTS.md` apply to all of it.
+in spectra's
+[`docs/OPEN-ITEMS.md`](https://github.com/lacklusteradmin/spectra/blob/main/docs/OPEN-ITEMS.md),
+and Rule 0 and
+[Funds and keys](https://github.com/lacklusteradmin/spectra/blob/main/AGENTS.md#funds-and-keys)
+in spectra's `AGENTS.md` apply to all of it.
 
 ## Tasks
 
