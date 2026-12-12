@@ -1,5 +1,17 @@
 # Changelog
 
+## Beta Commit 291
+
+- **The string tables are synced from spectra** (`resources/strings/`), with ten
+  sentences: core's refusals of a Safe transaction that pays a gas refund, of an
+  Aptos multisig session for another network, of a Solana token recipient
+  that is not a wallet, of an inscription whose postage is dust, of an EVM
+  send to the zero address or to the token's own contract, and of a scanned
+  code asking for a reference, memo or note the payment cannot carry.
+- Total: no .swift files changed; resource files: `resources/strings/`
+  (3 changed); `make lint` and `make check-ui` passing; tests passing in
+  `make test-ios` 129 → 129 and `make test-mac` 124 → 124.
+
 ## Beta Commit 290
 
 - **A transaction's detail shows the text memo core read for it**
