@@ -1,5 +1,18 @@
 # Changelog
 
+## Beta Commit 292
+
+- **The string tables are synced from spectra** (`resources/strings/`), with five new
+  sentences and two reworded: core's refusals of a SOL transfer below a new
+  account's rent, of a NEAR token recipient that does not exist, of a
+  scanned code with a parameter that does not decode or a Monero payment
+  ID, and of a Substrate junction written with a plus sign; the two Solana
+  recipient refusals read "what is sent to it" in place of "tokens sent to
+  it".
+- Total: no .swift files changed; resource files: `resources/strings/`
+  (3 changed); `make lint` and `make check-ui` passing; tests passing in
+  `make test-ios` 129 → 129 and `make test-mac` 124 → 124.
+
 ## Beta Commit 291
 
 - **The string tables are synced from spectra** (`resources/strings/`), with ten
